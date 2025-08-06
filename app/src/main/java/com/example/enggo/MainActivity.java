@@ -465,7 +465,7 @@ public class MainActivity extends AppCompatActivity {
             ContentRequest.Content content = new ContentRequest.Content(parts);
             ContentRequest request = new ContentRequest(Collections.singletonList(content));
 
-            Call<ContentResponse> call = chatbotApiService.generateContent("AIzaSyBdeG6_4-LMTqq8DpU03c0EufReVhAO1-4", request);
+            Call<ContentResponse> call = chatbotApiService.generateContent("", request);
             call.enqueue(new Callback<ContentResponse>() {
                 @Override
                 public void onResponse(Call<ContentResponse> call, Response<ContentResponse> response) {
